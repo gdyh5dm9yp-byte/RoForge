@@ -128,5 +128,3 @@ Source is in `src/roforge/`, tests in `tests/`, and sample scripts in `examples/
 See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and
 [SECURITY.md](SECURITY.md). Licensed under the [MIT License](LICENSE).
 
-To publish, extract the ZIP and upload the contents of the `RoForge` folder to
-your repository root, including `.github/` and `.gitignore`.
