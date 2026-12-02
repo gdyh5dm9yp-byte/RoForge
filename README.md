@@ -1,14 +1,39 @@
-# RoForge — Roblox Developer Toolkit
+<p align="center"><img src="assets/logo.svg" alt="RoForge — Roblox Developer Toolkit" width="800"></p>
 
-**0.1.0-alpha · Prototype**
+<p align="center">
+  <img src="https://img.shields.io/github/license/gdyh5dm9yp-byte/RoForge" alt="License">
+  <img src="https://img.shields.io/github/stars/gdyh5dm9yp-byte/RoForge" alt="GitHub stars">
+  <img src="https://img.shields.io/badge/version-0.1.0--alpha-orange" alt="Alpha version">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
+</p>
 
-A small, open-source Python terminal toolkit for reviewing Roblox Lua/Luau scripts.
-A minimal Rich interface provides colored panels, an interactive menu, and a
-compact `[R/F]` logo. Inspired by the clarity of developer terminal tools such as
-Claude Code; not affiliated with Anthropic or Roblox.
+A lightweight, open-source terminal toolkit for reviewing Roblox Lua/Luau scripts. Built with Python and Rich. All analysis runs locally.
 
-RoForge runs locally. No accounts, AI, telemetry, external APIs, graphical app,
-or executable compilation. Scripts are read, never executed or modified.
+> [!WARNING]
+> **Early alpha — v0.1.0-alpha.** RoForge is an experimental prototype. Features may behave unexpectedly, miss errors, or produce incorrect warnings. Bugs and breaking changes are possible. Always verify results in Roblox Studio.
+
+## Disclaimer
+
+RoForge is an independent open-source project and is not affiliated with or endorsed by Roblox Corporation or Anthropic. It does not execute or modify analyzed scripts, use AI, or send scripts to external services. The software is provided as-is under the MIT License.
+
+## Features and roadmap
+
+| Feature | Status | Notes |
+| --- | --- | --- |
+| Luau Code Analyzer | ✅ | Basic pattern-based warnings with line numbers |
+| Performance Analyzer | ✅ | Three simple performance review hints |
+| Dependency Visualizer | ✅ | Direct require() references in a terminal tree |
+| Interactive terminal menu | ✅ | Rich panels and colored output |
+| Recursive folder scanning | ✅ | Local Lua and Luau files |
+| Offline analysis | ✅ | After installing dependencies |
+| Additional code checks | 🚧 | Proposed future improvement |
+| More performance patterns | 🚧 | Proposed future improvement |
+| Local dependency resolution | 🚧 | Proposed future improvement |
+| Improved error handling and tests | 🚧 | Proposed future improvement |
+
+✅ — Implemented in the alpha; not necessarily bug-free.
+
+🚧 — Proposed roadmap item; not implemented or guaranteed.
 
 ## Requirements and installation
 
@@ -110,6 +135,14 @@ reference in an example illustrates detection, not a guarantee of Roblox support
 Always validate findings in Roblox Studio. `examples/Main.luau` deliberately
 contains invalid operators and is an analysis fixture, not a runnable game script.
 `examples/Clean.luau` and `examples/Config.luau` show clean inputs.
+
+## Troubleshooting
+
+**The `roforge` command is not found:** Activate the environment where you installed the package, or try `python -m roforge`.
+
+**No files found:** Select a directory containing .lua or .luau files, or provide a direct file path.
+
+**Unexpected warnings:** The analyzer uses heuristics, not a full parser. Verify the result in Roblox Studio and report reproducible issues on GitHub.
 
 ## Development and tests
 
