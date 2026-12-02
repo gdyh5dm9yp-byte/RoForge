@@ -1,11 +1,8 @@
 <p align="center"><img src="assets/logo.svg" alt="RoForge — Roblox Developer Toolkit" width="800"></p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/license/gdyh5dm9yp-byte/RoForge" alt="License">
-  <img src="https://img.shields.io/github/stars/gdyh5dm9yp-byte/RoForge" alt="GitHub stars">
-  <img src="https://img.shields.io/badge/version-0.1.0--alpha-orange" alt="Alpha version">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
-</p>
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/gdyh5dm9yp-byte/RoForge.svg?style=flat&cacheSeconds=300)](https://github.com/gdyh5dm9yp-byte/RoForge/stargazers) ![Version: 0.1.0-alpha](https://img.shields.io/badge/version-0.1.0--alpha-orange.svg) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
+
+[GitHub stars](https://github.com/gdyh5dm9yp-byte/RoForge/stargazers) · [MIT License](LICENSE) · v0.1.0-alpha · Python 3.10+
 
 A lightweight, open-source terminal toolkit for reviewing Roblox Lua/Luau scripts. Built with Python and Rich. All analysis runs locally.
 
