@@ -1,3 +1,0 @@
-Squad Busters preservation project - CI permission probe.
-This file tests whether the GitHub integration can push file contents.
-Safe to remove; it will be deleted immediately after the probe.
